@@ -23,11 +23,11 @@ The host can manage multiple clients, each connected to a different server. This
 ```
 +------------------------------------+
 |              HOST                  |
-|  (Agent Runtime / Application)    |
+|  (Agent Runtime / Application)     |
 |                                    |
-|  +----------+  +----------+       |
-|  | Client A |  | Client B |       |
-|  +----+-----+  +----+-----+       |
+|  +----------+  +----------+        |
+|  | Client A |  | Client B |        |
+|  +----+-----+  +----+-----+        |
 |       |              |             |
 +-------+--------------+-------------+
         |              |
